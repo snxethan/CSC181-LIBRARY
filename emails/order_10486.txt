@@ -1,0 +1,20 @@
+Subject: Your Order Confirmation - Order #10486
+
+To: Sandra Kim <sandra.kim@email.com>
+
+Hi Sandra,
+
+Thank you for your recent order from NeuShop. Here is a summary of your purchase:
+
+	Order Number: 10486
+	Item: Laptop Sleeve
+	Order Total: $19.99
+	Estimated Delivery: June 6
+
+If you have any questions about your order, reply to this email or contact
+us at support@NeuShop.com. Please have your order number ready when you reach out.
+
+Thanks again for shopping with us, Sandra. We hope you enjoy your Laptop Sleeve!
+
+Best,
+The NeuShop Team

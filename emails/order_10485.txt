@@ -1,0 +1,20 @@
+Subject: Your Order Confirmation - Order #10485
+
+To: Tom Nguyen <tom.nguyen@email.com>
+
+Hi Tom,
+
+Thank you for your recent order from NeuShop. Here is a summary of your purchase:
+
+	Order Number: 10485
+	Item: Webcam
+	Order Total: $61.20
+	Estimated Delivery: June 5
+
+If you have any questions about your order, reply to this email or contact
+us at support@NeuShop.com. Please have your order number ready when you reach out.
+
+Thanks again for shopping with us, Tom. We hope you enjoy your Webcam!
+
+Best,
+The NeuShop Team

@@ -1,0 +1,20 @@
+Subject: Your Order Confirmation - Order #10483
+
+To: James Lee <james.lee@email.com>
+
+Hi James,
+
+Thank you for your recent order from NeuShop. Here is a summary of your purchase:
+
+	Order Number: 10483
+	Item: USB-C Hub
+	Order Total: $22.50
+	Estimated Delivery: June 3
+
+If you have any questions about your order, reply to this email or contact
+us at support@NeuShop.com. Please have your order number ready when you reach out.
+
+Thanks again for shopping with us, James. We hope you enjoy your USB-C Hub!
+
+Best,
+The NeuShop Team

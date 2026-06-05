@@ -1,0 +1,20 @@
+Subject: Your Order Confirmation - Order #10482
+
+To: Maria Garcia <maria.garcia@email.com>
+
+Hi Maria,
+
+Thank you for your recent order from NeuShop. Here is a summary of your purchase:
+
+	Order Number: 10482
+	Item: Wireless Keyboard
+	Order Total: $34.99
+	Estimated Delivery: June 3
+
+If you have any questions about your order, reply to this email or contact
+us at support@NeuShop.com. Please have your order number ready when you reach out.
+
+Thanks again for shopping with us, Maria. We hope you enjoy your Wireless Keyboard!
+
+Best,
+The NeuShop Team

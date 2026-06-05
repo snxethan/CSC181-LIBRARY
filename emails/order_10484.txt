@@ -1,0 +1,20 @@
+Subject: Your Order Confirmation - Order #10484
+
+To: Priya Patel <priya.patel@email.com>
+
+Hi Priya,
+
+Thank you for your recent order from NeuShop. Here is a summary of your purchase:
+
+	Order Number: 10484
+	Item: Monitor Stand
+	Order Total: $47.00
+	Estimated Delivery: June 5
+
+If you have any questions about your order, reply to this email or contact
+us at support@NeuShop.com. Please have your order number ready when you reach out.
+
+Thanks again for shopping with us, Priya. We hope you enjoy your Monitor Stand!
+
+Best,
+The NeuShop Team

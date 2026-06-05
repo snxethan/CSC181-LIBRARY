@@ -1,0 +1,125 @@
+[
+    {
+        "id": 1,
+        "description": "A Light in the Attic",
+        "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+        "priceData": [
+            {
+                "productId": 1,
+                "scrapeDate": "2026-05-07T01:22:09.523353",
+                "price": "None",
+                "averageRating": "None"
+            },
+            {
+                "productId": 1,
+                "scrapeDate": "2026-05-07T01:39:05.226877",
+                "price": 51.77,
+                "averageRating": 3
+            },
+            {
+                "productId": 1,
+                "scrapeDate": "2026-05-07T01:40:48.827438",
+                "price": 51.77,
+                "averageRating": 3
+            },
+            {
+                "productId": 1,
+                "scrapeDate": "2026-05-07T01:44:17.540117",
+                "price": 51.77,
+                "averageRating": 3
+            },
+            {
+                "productId": 1,
+                "scrapeDate": "2026-05-07T01:45:07.951094",
+                "price": 51.77,
+                "averageRating": 3
+            },
+            {
+                "productId": 1,
+                "scrapeDate": "2026-05-07T01:54:53.722800",
+                "price": 51.77,
+                "averageRating": 3
+            },
+            {
+                "productId": 1,
+                "scrapeDate": "2026-05-07T02:01:44.763599",
+                "price": 51.77,
+                "averageRating": 3
+            },
+            {
+                "productId": 1,
+                "scrapeDate": "2026-05-07T02:02:56.510939",
+                "price": 51.77,
+                "averageRating": 3
+            },
+            {
+                "productId": 1,
+                "scrapeDate": "2026-05-07T02:07:33.976614",
+                "price": 51.77,
+                "averageRating": 3
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "description": "Toshiba Portege X20W-D-10V Black/Blue",
+        "url": "https://webscraper.io/test-sites/e-commerce/static/product/145",
+        "priceData": [
+            {
+                "productId": 2,
+                "scrapeDate": "2026-05-07T01:22:11.065223",
+                "price": null,
+                "averageRating": null
+            },
+            {
+                "productId": 2,
+                "scrapeDate": "2026-05-07T01:39:05.806300",
+                "price": 1366.32,
+                "averageRating": null
+            },
+            {
+                "productId": 2,
+                "scrapeDate": "2026-05-07T01:40:49.238661",
+                "price": 1366.32,
+                "averageRating": 11
+            },
+            {
+                "productId": 2,
+                "scrapeDate": "2026-05-07T01:44:18.208594",
+                "price": 1366.32,
+                "averageRating": 11
+            },
+            {
+                "productId": 2,
+                "scrapeDate": "2026-05-07T01:45:08.394903",
+                "price": 1366.32,
+                "averageRating": 11
+            },
+            {
+                "productId": 2,
+                "scrapeDate": "2026-05-07T01:54:54.549299",
+                "price": 1366.32,
+                "averageRating": 11
+            },
+            {
+                "productId": 2,
+                "scrapeDate": "2026-05-07T02:01:45.471451",
+                "price": 1366.32,
+                "averageRating": 11
+            },
+            {
+                "productId": 2,
+                "scrapeDate": "2026-05-07T02:02:56.932321",
+                "price": 1366.32,
+                "averageRating": 11
+            },
+            {
+                "productId": 2,
+                "scrapeDate": "2026-05-07T02:07:34.940467",
+                "price": 1366.32,
+                "averageRating": 11
+            }
+        ]
+        } 
+    
+]
